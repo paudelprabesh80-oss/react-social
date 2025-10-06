@@ -19,7 +19,7 @@ const router = createBrowserRouter(
     },
   ],
   {
-    basename: "/react-social", // 👈 this is the important line
+    basename: "/react-social", // 
   }
 );
 
